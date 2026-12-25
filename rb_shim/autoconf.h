@@ -1,0 +1,1 @@
+/* Empty autoconf.h for openfpgaSDK standalone Rockbox rbcodec build */

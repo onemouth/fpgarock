@@ -1,0 +1,46 @@
+fpgarock — RockboxOS for Analogue Pocket
+Copyright (c) 2026 onemouth
+
+This project is licensed under the GNU General Public License, Version 3
+(see LICENSE).
+
+================================================================================
+Third-Party Components & Notices
+================================================================================
+
+1. Rockbox (lib/rbcodec codecs, DSP, fixedpoint, 16-GNU-Unifont.bdf)
+   https://github.com/Rockbox/rockbox
+   Commit: d8e1a69afd53d4b2c2d851c8b072c07ab38f81dc
+   License: GNU General Public License v2 or later (GPL-2.0-or-later)
+
+2. GNU Unifont (16-GNU-Unifont.bdf)
+   License: GNU General Public License v2 or later with GNU Font Embedding Exception
+
+3. FatFs — Generic FAT Filesystem Module (third_party/fatfs/)
+   Copyright (C) ChaN
+   http://elm-chan.org/fsw/ff/
+   License: FatFs License (BSD-style permissive license)
+
+4. stb_image.h (third_party/stb_image.h)
+   Copyright (c) Sean Barrett
+   https://github.com/nothings/stb
+   License: Public Domain / MIT License
+
+5. openfpgaOS / openfpgaSDK (os25 runtime, SDK headers, musl libc)
+   https://github.com/openfpgaOS/openfpgaSDK
+   Commit: 792677f75d6bdf9cdc7f35967c3912399f9cb80f
+   License: Apache License 2.0 (see upstream NOTICE below)
+
+   --- Upstream openfpgaOS SDK NOTICE ---
+   openfpgaOS SDK
+   Copyright (c) 2026 ThinkElastic <Think@Elastic.com>
+
+   This product includes software developed by ThinkElastic, licensed under the
+   Apache License, Version 2.0.
+   * src/sdk/musl/: musl libc — Copyright (c) the musl contributors — MIT License.
+   * runtime/pocket/{os25.rbf_r, os.bin, loader.bin}: Prebuilt openfpgaOS FPGA
+     bitstream and OS binaries. The synthesized bitstream embeds third-party RTL
+     from the main openfpgaOS repository — Analogue Pocket Framework (proprietary),
+     Analogizer / MiSTer-derived video cores (GPL-2.0), and Intel/Altera
+     megafunction IP. Consult https://github.com/openfpgaOS/openfpgaCore NOTICE
+     for full details.
