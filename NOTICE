@@ -1,5 +1,8 @@
-fpgarock — RockboxOS for Analogue Pocket
+PocketRock (fpgarock) — Music Player for Analogue Pocket
 Copyright (c) 2026 onemouth
+
+Independent openFPGA music player powered by upstream Rockbox lib/rbcodec
+and openfpgaOS (os25). Not affiliated with or endorsed by the Rockbox project.
 
 This project is licensed under the GNU General Public License, Version 3
 (see LICENSE).

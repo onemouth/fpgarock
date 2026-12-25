@@ -1,4 +1,4 @@
-# Rockbox on openfpgaOS SDK (stock os25, zero FPGA modifications)
+# PocketRock — Analogue Pocket music player on openfpgaOS SDK (stock os25, zero FPGA modifications)
 
 ROCKBOX_DIR ?= deps/rockbox
 SDK_ROOT    ?= deps/openfpgaSDK
@@ -177,9 +177,9 @@ endef
 $(foreach s,$(FATFS_SRCS),$(eval $(call HOST_FATFS_RULE,$(s))))
 
 # ── Pocket RV32IMAFC ELF ─────────────────────────────────────────────
-build: build/rockboxos.elf
+build: build/pocketrock.elf
 
-build/rockboxos.elf: $(RV_APP_OBJS) $(RV_FATFS_OBJS) $(RV_CODEC_OBJS) $(RV_DSP_OBJS) $(SDK_DIR)/app.ld $(RV_CRT)
+build/pocketrock.elf: $(RV_APP_OBJS) $(RV_FATFS_OBJS) $(RV_CODEC_OBJS) $(RV_DSP_OBJS) $(SDK_DIR)/app.ld $(RV_CRT)
 	@mkdir -p $(dir $@)
 	$(RV_CC) $(RV_LDFLAGS) -o $@ $(RV_CRT) $(RV_APP_OBJS) $(RV_FATFS_OBJS) $(RV_CODEC_OBJS) $(RV_DSP_OBJS) $(RV_LIBS)
 	$(RV_SIZE) $@
@@ -241,7 +241,7 @@ endef
 $(foreach s,$(FATFS_SRCS),$(eval $(call RV_FATFS_RULE,$(s))))
 
 # ── Standalone Pocket core package (stock os25, zero FPGA changes) ───
-package: build/rockboxos.elf
+package: build/pocketrock.elf
 	SDK_ROOT="$(SDK_ROOT)" python3 package.py
 
 clean:

@@ -1,6 +1,8 @@
-# fpgarock — RockboxOS for Analogue Pocket
+# PocketRock
 
-Native openFPGA music player for Analogue Pocket (`onemouth.RockboxOS`) powered by **unmodified upstream Rockbox codecs, DSP, and GNU Unifont**, running on stock **`openfpgaOS` / `openfpgaSDK` (`os25`, 95 MHz RV32IMAFC)** with **zero FPGA modifications**.
+Native openFPGA music player for Analogue Pocket (`onemouth.PocketRock`), powered by **unmodified upstream Rockbox `lib/rbcodec` codecs, DSP, and GNU Unifont** on stock **`openfpgaOS` / `openfpgaSDK` (`os25`, 95 MHz RV32IMAFC)** with **zero FPGA modifications**.
+
+> **Note:** PocketRock is an independent project that reuses upstream Rockbox audio codecs (`lib/rbcodec`) and font data under GPL. It is not an official Rockbox port and is not affiliated with or endorsed by the Rockbox project.
 
 ## Features (v1.0.0)
 
@@ -16,7 +18,7 @@ Native openFPGA music player for Analogue Pocket (`onemouth.RockboxOS`) powered 
   3. Telemetry HUD (CPU clock, decode speed, audio backlog, underruns)
 - **Playback & Persistence:**
   - ±10 s seek (`CODEC_ACTION_SEEK_TIME`), software volume (-40 to 0 dB), background browsing
-  - Save-slot persistence (`rockboxos_0.sav`, CRC32-protected) for volume, WPS view, last folder, and resume position
+  - Save-slot persistence (`pocketrock_0.sav`, CRC32-protected) for volume, WPS view, last folder, and resume position
   - Key-lock + black-screen mode (`Select`)
 
 ## Controls
@@ -38,12 +40,12 @@ Native openFPGA music player for Analogue Pocket (`onemouth.RockboxOS`) powered 
 
 ## SD Card Installation
 
-1. Download `onemouth.RockboxOS-v1.0.0.zip` from [Releases](https://github.com/onemouth/fpgarock/releases) and extract it to the root of your Analogue Pocket SD card (`Cores/`, `Assets/`, `Platforms/`).
+1. Download `onemouth.PocketRock-v1.0.0.zip` from [Releases](https://github.com/onemouth/fpgarock/releases) and extract it to the root of your Analogue Pocket SD card (`Cores/`, `Assets/`, `Platforms/`).
 2. Create a FAT32 disk image (`<= 4 GiB`, stock `os25` 32-bit data-slot limit) containing your `/Music` library and copy it to:
    ```
-   Assets/rockboxos/common/music.img
+   Assets/pocketrock/common/music.img
    ```
-3. On Analogue Pocket, launch **openFPGA → Other → RockboxOS**.
+3. On Analogue Pocket, launch **openFPGA → Other → PocketRock**.
 
 ## Build from Source
 

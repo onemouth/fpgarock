@@ -4,9 +4,9 @@
 #include <string.h>
 
 #ifdef OF_PC
-#define SAVE_PATH "build/rockboxos_0.sav"
+#define SAVE_PATH "build/pocketrock_0.sav"
 #else
-#define SAVE_PATH "rockboxos_0.sav"
+#define SAVE_PATH "pocketrock_0.sav"
 #endif
 
 static uint32_t calc_crc32(const void *data, size_t len) {

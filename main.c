@@ -328,7 +328,7 @@ static void render_ui(void) {
     /* Top bar */
     draw_rect(fb, 0, 0, OF_SCREEN_W, 20, COL_BAR);
     char hdr[48];
-    snprintf(hdr, sizeof(hdr), "RockboxOS  Vol:%ddB", (int)g_saved.volume_db);
+    snprintf(hdr, sizeof(hdr), "PocketRock  Vol:%ddB", (int)g_saved.volume_db);
     draw_text8(fb, 6, 6, hdr, COL_ACCENT, 24);
     if (g_playing) {
         char st[20];

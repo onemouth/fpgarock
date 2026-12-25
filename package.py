@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Package onemouth.RockboxOS for Analogue Pocket using stock openfpgaOS os25 (no FPGA changes)."""
+"""Package onemouth.PocketRock for Analogue Pocket using stock openfpgaOS os25 (no FPGA changes)."""
 import json
 import os
 import shutil
@@ -10,12 +10,12 @@ ROOT = Path(__file__).resolve().parent
 SDK = Path(os.environ.get("SDK_ROOT", str(ROOT / "deps" / "openfpgaSDK"))).resolve()
 RUNTIME = SDK / "runtime" / "pocket"
 TPL = SDK / "src" / "sdk" / "platforms" / "pocket" / "templates"
-ELF = ROOT / "build" / "rockboxos.elf"
+ELF = ROOT / "build" / "pocketrock.elf"
 DIST = ROOT / "build" / "dist"
 AUTHOR = "onemouth"
-SHORT = "RockboxOS"
-PLATFORM = "rockboxos"
-APP = "rockboxos"
+SHORT = "PocketRock"
+PLATFORM = "pocketrock"
+APP = "pocketrock"
 BITSTREAM = "os25"
 VERSION = "1.0.0"
 DATE = "2026-04-20"
@@ -27,7 +27,7 @@ def render_tpl(name: str) -> str:
     for k, v in {
         "{{AUTHOR}}": AUTHOR,
         "{{SHORT}}": SHORT,
-        "{{NAME}}": "RockboxOS",
+        "{{NAME}}": "PocketRock",
         "{{PLATFORM}}": PLATFORM,
         "{{APP}}": APP,
         "{{BITSTREAM}}": BITSTREAM,
@@ -105,7 +105,7 @@ def main() -> None:
                 zf.write(p, p.relative_to(DIST))
 
     print(f"Packaged {DIST} -> {ZIP_OUT} ({ZIP_OUT.stat().st_size:,} bytes)")
-    print("NOTE: Place a FAT32 music.img (<= 4 GiB) at Assets/rockboxos/common/music.img on SD.")
+    print("NOTE: Place a FAT32 music.img (<= 4 GiB) at Assets/pocketrock/common/music.img on SD.")
 
 
 if __name__ == "__main__":
