@@ -95,7 +95,7 @@ def main() -> None:
             ],
         }
     }
-    (asset_core / "RockboxOS.json").write_text(json.dumps(inst, indent=4) + "\n")
+    (asset_core / f"{SHORT}.json").write_text(json.dumps(inst, indent=4) + "\n")
 
     if ZIP_OUT.exists():
         ZIP_OUT.unlink()
